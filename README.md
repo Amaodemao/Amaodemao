@@ -1,6 +1,6 @@
 ### Hi and Welcome to my cattery!
 
-I'm Haonan Bai, an undergraduate CS student at the Chinese University of Hong Kong.
+My name is Haonan Bai. I am a Masters student at the University of British Columbia.
 
 You can call me Ben Bai or Amao（阿猫）.
 
