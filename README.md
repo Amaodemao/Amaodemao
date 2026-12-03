@@ -2,7 +2,7 @@
 
 My name is Haonan Bai. I am a Masters student at the University of British Columbia.
 
-You can call me Ben Bai or Amao（阿猫）.
+You can call me Amao（阿猫）.
 
 <!--
 **Amaodemao/Amaodemao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
